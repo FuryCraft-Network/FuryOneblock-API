@@ -2,7 +2,7 @@
 
 ## [1.0.0] - 2026-12-08
 
-### Dodano
+### Zmiany
 - Wyodrębniono samodzielny moduł `FuryOneblock-API` budowany do niezależnego pliku JAR (`FuryOneblock-API-1.0-SNAPSHOT.jar`, `-javadoc.jar`, `-sources.jar`).
 - Dodano główny interfejs usługi `FuryOneblockAPI` rejestrowany przez Bukkit `ServicesManager` oraz metodę pomocniczą `FuryOneblockAPI.get()`.
 - Dodano rekord `OneBlockPlayerProgress` z informacjami o progresie gracza:
