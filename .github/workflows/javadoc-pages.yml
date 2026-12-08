@@ -3,10 +3,8 @@ name: Deploy FuryOneblock-API Javadoc to GitHub Pages
 on:
   push:
     branches:
-      - main
-    paths:
-      - 'FuryOneblock-API/**'
-      - '.github/workflows/javadoc-pages.yml'
+      - master
+      - feature/furyoneblock-api
   workflow_dispatch:
 
 permissions:
@@ -37,12 +35,12 @@ jobs:
       - name: Build FuryOneblock-API Javadoc
         run: |
           chmod +x gradlew
-          ./gradlew :FuryOneblock-API:javadoc
+          ./gradlew javadoc
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: FuryOneblock-API/build/docs/javadoc
+          path: build/docs/javadoc
 
   deploy:
     environment:
@@ -54,4 +52,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
