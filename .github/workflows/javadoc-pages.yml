@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - master
-      - feature/furyoneblock-api
   workflow_dispatch:
 
 permissions:
